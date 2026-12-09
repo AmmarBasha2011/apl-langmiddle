@@ -1,20 +1,20 @@
 {
-  "name": "langmiddle",
-  "package": "langmiddle",
-  "version": "1.0.0",
-  "title": "مكتبة langmiddle — مكتبة langmiddle للغة APL للغة APL",
-  "description": "مكتبة langmiddle للغة APL. كلمات عربية للغة APL تلف حزمة langmiddle.",
-  "entry": "langmiddle_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "langmiddle"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "langmiddle"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-langmiddle"
+ "name": "langmiddle",
+ "package": "langmiddle",
+ "version": "1.0.0",
+ "title": "مكتبة langmiddle للغة APL",
+ "description": "مكتبة langmiddle للغة APL. كلمات عربية للغة APL تلف حزمة langmiddle.",
+ "entry": "langmiddle_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "langmiddle"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "langmiddle"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-langmiddle"
 }
