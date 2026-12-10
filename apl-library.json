@@ -3,7 +3,7 @@
  "package": "langmiddle",
  "version": "1.0.0",
  "title": "مكتبة langmiddle للغة APL",
- "description": "مكتبة langmiddle للغة APL. كلمات عربية للغة APL تلف حزمة langmiddle.",
+ "description": "وسائط لسلاسل LangChain بأسماء عربية: إعدادات التخزين وإدارة الوقائع.",
  "entry": "langmiddle_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
